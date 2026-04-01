@@ -82,5 +82,29 @@
 
   </form>
 </div>
+<script>
+  window.onload = function() {
+    var myModal = new bootstrap.Modal(document.getElementById('popupImage'));
+    myModal.show();
+  }
+  </script>
+<!-- POPUP -->
+<div class="modal fade" id="popupImage" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content bg-dark">
+      
+      <div class="modal-body text-center">
+        <img src="songan.jpg" class="img-fluid rounded" alt="Songkran">
+      </div>
+
+      <div class="text-center pb-3">
+        <button type="button" class="btn btn-light" data-bs-dismiss="modal">
+          ปิด
+        </button>
+      </div>
+
+    </div>
+  </div>
+</div>
 </body>
 </html>
